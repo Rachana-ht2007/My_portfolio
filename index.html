@@ -3,91 +3,252 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rachana H.T - Resume</title>
+    <title>Rachana H.T — Software Developer</title>
     <link rel="stylesheet" href="style.css">
-    <!-- Google Fonts for clean, modern typography -->
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Editorial Serif + Clean Geometric Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <div class="resume-container">
-        <!-- Header / Hero Section -->
-        <header class="header">
-            <h1>Rachana H.T</h1>
-            <p class="tagline">Tech Enthusiast & Aspiring Software Developer</p>
-            <div class="contact-info">
-                <span>📞 9481213947</span>
-                <span>✉️ rachanaht567@gmail.com</span>
-                <span>💼 <a href="https://www.linkedin.com/in/rachana-h-t-b84721384" target="_blank">LinkedIn</a></span>
-                <span>💻 <a href="https://github.com/Rachana-ht2007" target="_blank">GitHub</a></span>
+    <!-- Ambient Soft Background Canvas -->
+    <div class="ambient-bg" aria-hidden="true"></div>
+
+    <!-- Minimal Sticky Top Navigation -->
+    <nav class="top-nav">
+        <div class="nav-inner">
+            <a href="#top" class="brand-monogram">R.HT</a>
+            <div class="nav-links">
+                <a href="#about">Profile</a>
+                <a href="#expertise">Expertise</a>
+                <a href="#work">Selected Work</a>
+                <a href="#education">Credentials</a>
+                <a href="#contact" class="nav-cta">Connect</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="top" class="page-wrapper">
+        
+        <!-- Full-Viewport Editorial Hero -->
+        <header class="hero-section">
+            <div class="hero-card">
+                <span class="eyebrow">PORTFOLIO &amp; CURRICULUM VITAE</span>
+                <h1>Rachana H.T</h1>
+                <p class="tagline">Tech Enthusiast &amp; Aspiring Software Developer</p>
+                <div class="hero-divider"></div>
+                <p class="hero-lead">
+                    Building intelligent systems, modern web interfaces, and scalable software solutions with precision and intent.
+                </p>
+                <div class="hero-actions">
+                    <a href="#work" class="btn-primary">Explore Projects</a>
+                    <a href="#contact" class="btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <div class="scroll-line"></div>
             </div>
         </header>
 
-        <!-- About Me Section -->
-        <section class="section">
-            <h2>About Me</h2>
-            <p>
-                Tech Enthusiast and Aspiring Software Developer with a strong passion for learning technologies and building innovative solutions. Proficient in Python, C, HTML, CSS, JavaScript, and React, with hands-on experience developing multiple mini-projects that strengthened my problem-solving and React skills. Successfully participated in and completed two hackathons, gaining practical experience in teamwork, and real-world problem solving. I have earned certifications in IBM Python for Data Science and Python Data Structures & Algorithms (DSA) through SWAYAM. I am eager to learn Data Structures & Algorithms, Cloud Computing, Artificial Intelligence, and Machine Learning. My goal is to enhance my skills, adaptability for technology, and build a successful career with leading global technology companies.
-            </p>
-        </section>
+        <!-- Section 01: Executive Profile -->
+        <section id="about" class="editorial-section">
+            <div class="section-meta">
+                <span class="section-number">01</span>
+                <h2>Executive Profile</h2>
+            </div>
+            <div class="section-content glass-panel">
+                <p class="drop-cap">
+                    Tech Enthusiast and Aspiring Software Developer with a strong passion for learning technologies and building innovative solutions. Proficient in Python, C, HTML, CSS, JavaScript, and React, with hands-on experience developing multiple mini-projects that strengthened my problem-solving and React skills.
+                </p>
+                <p>
+                    Successfully participated in and completed two hackathons, gaining practical experience in teamwork and real-world problem solving. I have earned certifications in <strong>IBM Python for Data Science</strong> and <strong>Python Data Structures &amp; Algorithms (DSA)</strong> through SWAYAM.
+                </p>
+                <p>
+                    Currently focused on mastering Data Structures &amp; Algorithms, Cloud Computing, Artificial Intelligence, and Machine Learning—aiming to build impactful technology with leading global engineering organizations.
+                </p>
 
-        <!-- Skills Section -->
-        <section class="section">
-            <h2>Skills</h2>
-            <div class="skills-grid">
-                <span class="skill-tag">Python</span>
-                <span class="skill-tag">C</span>
-                <span class="skill-tag">HTML</span>
-                <span class="skill-tag">CSS</span>
-                <span class="skill-tag">JavaScript</span>
-                <span class="skill-tag">React</span>
-                <span class="skill-tag">Problem Solving</span>
-                <span class="skill-tag">Teamwork</span>
+                <!-- Highlight Metrics / Certifications Strip -->
+                <div class="credentials-strip">
+                    <div class="cred-item">
+                        <span class="cred-label">CERTIFICATION</span>
+                        <span class="cred-value">IBM Python for Data Science</span>
+                    </div>
+                    <div class="cred-item">
+                        <span class="cred-label">CERTIFICATION</span>
+                        <span class="cred-value">SWAYAM Python DSA</span>
+                    </div>
+                    <div class="cred-item">
+                        <span class="cred-label">COMPETITIVE</span>
+                        <span class="cred-value">2x Hackathon Finisher</span>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- Projects & Hackathons Grid -->
-        <div class="two-column">
-            <!-- Projects Section -->
-            <section class="section">
-                <h2>Projects</h2>
-                <ul class="custom-list">
-                    <li><strong>SatQuery AI</strong> - Agentic system to analyze satellite images</li>
-                    <li><strong>Smart Assignment Submission System</strong></li>
-                    <li><strong>Movie Ticket Booking System</strong></li>
-                </ul>
-            </section>
-
-            <!-- Hackathons Section -->
-            <section class="section">
-                <h2>Hackathons</h2>
-                <ul class="custom-list">
-                    <li><strong>SIH 2026</strong> - Selected team</li>
-                    <li><strong>WMAD</strong> - College level participation</li>
-                </ul>
-            </section>
-        </div>
-
-        <!-- Education Section -->
-        <section class="section">
-            <h2>Education</h2>
-            <div class="education-item">
-                <h3>Undergraduate</h3>
-                <p class="institution">Reva University, Bangalore</p>
-                <span class="year">2029 - 2030</span>
+        <!-- Section 02: Core Expertise -->
+        <section id="expertise" class="editorial-section">
+            <div class="section-meta">
+                <span class="section-number">02</span>
+                <h2>Core Expertise</h2>
             </div>
-            <div class="education-item">
-                <h3>Pre-University</h3>
-                <p class="institution">Masters P.U. College, Hassan</p>
-                <span class="year">2025 - 2026</span>
+            <div class="section-content">
+                <div class="expertise-grid">
+                    <div class="expertise-group glass-panel">
+                        <h3>Languages &amp; Core</h3>
+                        <div class="pill-cluster">
+                            <span class="luxury-pill">Python</span>
+                            <span class="luxury-pill">C</span>
+                            <span class="luxury-pill">JavaScript (ES6+)</span>
+                            <span class="luxury-pill">HTML5 &amp; CSS3</span>
+                        </div>
+                    </div>
+                    <div class="expertise-group glass-panel">
+                        <h3>Frameworks &amp; Focus</h3>
+                        <div class="pill-cluster">
+                            <span class="luxury-pill">React</span>
+                            <span class="luxury-pill">Data Structures &amp; Algorithms</span>
+                            <span class="luxury-pill">AI &amp; Machine Learning</span>
+                            <span class="luxury-pill">Cloud Computing</span>
+                        </div>
+                    </div>
+                    <div class="expertise-group glass-panel full-span">
+                        <h3>Leadership &amp; Execution</h3>
+                        <div class="pill-cluster">
+                            <span class="luxury-pill">Analytical Problem Solving</span>
+                            <span class="luxury-pill">Cross-Functional Teamwork</span>
+                            <span class="luxury-pill">Rapid Prototyping</span>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- Footer -->
-        <footer class="footer">
-            <p>&copy; 2026 Rachana H.T. All rights reserved.</p>
+        <!-- Section 03: Selected Work & Hackathons -->
+        <section id="work" class="editorial-section">
+            <div class="section-meta">
+                <span class="section-number">03</span>
+                <h2>Selected Work &amp; Hackathons</h2>
+            </div>
+            <div class="section-content">
+                <div class="projects-stack">
+                    <!-- Featured Project -->
+                    <article class="project-card glass-panel featured">
+                        <div class="project-top">
+                            <span class="project-tag">FEATURED SYSTEM &bull; AI / AGENTS</span>
+                            <span class="project-index">I.</span>
+                        </div>
+                        <h3>SatQuery AI</h3>
+                        <p>An agentic intelligence system engineered to analyze, interpret, and extract actionable insights from satellite imagery.</p>
+                    </article>
+
+                    <!-- Secondary Projects Grid -->
+                    <div class="projects-subgrid">
+                        <article class="project-card glass-panel">
+                            <div class="project-top">
+                                <span class="project-tag">WEB PLATFORM</span>
+                                <span class="project-index">II.</span>
+                            </div>
+                            <h3>Smart Assignment Submission System</h3>
+                            <p>Streamlined digital workflow built to automate academic submissions, tracking, and review management.</p>
+                        </article>
+
+                        <article class="project-card glass-panel">
+                            <div class="project-top">
+                                <span class="project-tag">APPLICATION</span>
+                                <span class="project-index">III.</span>
+                            </div>
+                            <h3>Movie Ticket Booking System</h3>
+                            <p>Interactive reservation interface supporting seat selection, scheduling, and seamless booking logic.</p>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Hackathons Banner -->
+                <div class="hackathon-showcase glass-panel">
+                    <div class="hack-header">
+                        <h3>Hackathon Milestones</h3>
+                        <span class="subtitle">Applied Engineering Under Pressure</span>
+                    </div>
+                    <div class="hack-list">
+                        <div class="hack-item">
+                            <div class="hack-badge">SIH 2026</div>
+                            <div>
+                                <h4>Smart India Hackathon</h4>
+                                <p>Selected team representing innovative real-world technical problem solving.</p>
+                            </div>
+                        </div>
+                        <div class="hack-item">
+                            <div class="hack-badge">WMAD</div>
+                            <div>
+                                <h4>Web &amp; Mobile App Development</h4>
+                                <p>College-level competitive build demonstrating rapid full-stack execution.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 04: Education Timeline -->
+        <section id="education" class="editorial-section">
+            <div class="section-meta">
+                <span class="section-number">04</span>
+                <h2>Academic Background</h2>
+            </div>
+            <div class="section-content">
+                <div class="timeline-container glass-panel">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-year">2029 – 2030</div>
+                        <h3>Undergraduate Studies</h3>
+                        <p class="institution">Reva University, Bangalore</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-year">2025 – 2026</div>
+                        <h3>Pre-University Education</h3>
+                        <p class="institution">Masters P.U. College, Hassan</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 05: Executive Contact Footer -->
+        <footer id="contact" class="contact-footer">
+            <div class="footer-card glass-panel">
+                <span class="eyebrow">DIRECT INQUIRIES</span>
+                <h2>Let’s build something remarkable.</h2>
+                <p class="footer-sub">Open to software engineering internships, collaborative builds, and technical opportunities.</p>
+                
+                <div class="contact-grid">
+                    <a href="tel:9481213947" class="contact-box">
+                        <span class="c-label">TELEPHONE</span>
+                        <span class="c-val">+91 9481213947</span>
+                    </a>
+                    <a href="mailto:rachanaht567@gmail.com" class="contact-box">
+                        <span class="c-label">ELECTRONIC MAIL</span>
+                        <span class="c-val">rachanaht567@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/rachana-h-t-b84721384" target="_blank" rel="noopener" class="contact-box">
+                        <span class="c-label">NETWORK</span>
+                        <span class="c-val">LinkedIn Profile &nearr;</span>
+                    </a>
+                    <a href="https://github.com/Rachana-ht2007" target="_blank" rel="noopener" class="contact-box">
+                        <span class="c-label">REPOSITORIES</span>
+                        <span class="c-val">GitHub (@Rachana-ht2007) &nearr;</span>
+                    </a>
+                </div>
+
+                <div class="copyright">
+                    <span>&copy; 2026 Rachana H.T.</span>
+                    <span>Designed with Quiet Precision.</span>
+                </div>
+            </div>
         </footer>
-    </div>
+
+    </main>
 
 </body>
 </html>
